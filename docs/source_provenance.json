@@ -1,0 +1,230 @@
+[
+  {
+    "source": "hybrid/feature/Pixel_level/final_fusion.py",
+    "target": "pixel_level/_shared.py",
+    "sha256": "b319384ec4e830d27964db836f3849bf0f9f0cec546ceb0c7920da8006898c2e",
+    "note": "Shared original helpers"
+  },
+  {
+    "source": "hybrid/feature/Pixel_level/final_fusion.py",
+    "target": "pixel_level/laplacian_pyramid.py",
+    "sha256": "b319384ec4e830d27964db836f3849bf0f9f0cec546ceb0c7920da8006898c2e",
+    "note": "Original kernel extracted without numerical edits"
+  },
+  {
+    "source": "hybrid/feature/Pixel_level/final_fusion.py",
+    "target": "pixel_level/dwt_fusion.py",
+    "sha256": "b319384ec4e830d27964db836f3849bf0f9f0cec546ceb0c7920da8006898c2e",
+    "note": "Original kernel extracted without numerical edits"
+  },
+  {
+    "source": "hybrid/feature/Pixel_level/final_fusion.py",
+    "target": "pixel_level/dtcwt_style_fusion.py",
+    "sha256": "b319384ec4e830d27964db836f3849bf0f9f0cec546ceb0c7920da8006898c2e",
+    "note": "Original kernel extracted without numerical edits"
+  },
+  {
+    "source": "hybrid/feature/Pixel_level/final_fusion.py",
+    "target": "pixel_level/gff_fusion.py",
+    "sha256": "b319384ec4e830d27964db836f3849bf0f9f0cec546ceb0c7920da8006898c2e",
+    "note": "Original kernel with explicit option for the unchanged bilateral fallback; auto preserves availability-based selection."
+  },
+  {
+    "source": "hybrid/feature/Pixel_level/pixel_fusion_methods.py",
+    "target": "pixel_level/batch_candidate.py",
+    "sha256": "1570c89ebe1439c3b04c664a1094ea48d474279804a600fc3f97a986dd164963",
+    "note": "Alternate available combined implementation from Feature; assess against archived pixels"
+  },
+  {
+    "source": "hybrid/feature/01_Edge_Feature_Fusion/edge_feature_fusion.py",
+    "target": "feature_level/edge_fusion.py",
+    "sha256": "03ef4c2b83f3c3f760d35d68aa7727238206f18252046c111f2317cd16d1f236",
+    "note": "Available candidate; archive provenance evaluated separately"
+  },
+  {
+    "source": "hybrid/feature/01_Edge_Feature_Fusion/edge_feature_fusion_fast.py",
+    "target": "feature_level/edge_fusion_fast.py",
+    "sha256": "383fa163fadc5ac1babd563e15a9b33eec690b048cd4e9179b69732748f60975",
+    "note": "Available candidate; archive provenance evaluated separately"
+  },
+  {
+    "source": "hybrid/feature/02_Segment_Feature_Fusion/segment_feature_fusion.py",
+    "target": "feature_level/segment_fusion.py",
+    "sha256": "5f5a86f2ac3c01cde78627dedc798b5395764f4b30ec3fb1178594cfbce25287",
+    "note": "Available candidate; archive provenance evaluated separately"
+  },
+  {
+    "source": "hybrid/feature/02_Segment_Feature_Fusion/segment_feature_fusion_fast.py",
+    "target": "feature_level/segment_fusion_fast.py",
+    "sha256": "c7e4eea1a815733a293c09b105bc27dda23196010071a70248eb7c15b5d7177f",
+    "note": "Available candidate; archive provenance evaluated separately"
+  },
+  {
+    "source": "hybrid/feature/03_SIFT_Feature_Fusion/sift_feature_fusion.py",
+    "target": "feature_level/sift_fusion.py",
+    "sha256": "8aa71dbddf5c01f861bea822e8694d66637c4a695bc23310b94a082e8e92fe30",
+    "note": "Available candidate; archive provenance evaluated separately"
+  },
+  {
+    "source": "hybrid/feature/03_SIFT_Feature_Fusion/sift_feature_fusion_fast.py",
+    "target": "feature_level/sift_fusion_fast.py",
+    "sha256": "d095940873ea9cb20f7120620b8f4f0d04d5ff100390f315bdd6550dbc7a3545",
+    "note": "Available candidate; archive provenance evaluated separately Selected as runner default in authenticity audit; see verification."
+  },
+  {
+    "source": "hybrid/feature/04_Deep_Feature_Fusion/deep_feature_fusion.py",
+    "target": "feature_level/deep_feature_fusion.py",
+    "sha256": "42d859ee7084ce9a8cb89f84f85d7d6f9d1b3265d6d9a4f9edc235372642e5f3",
+    "note": "Available candidate; archive provenance evaluated separately"
+  },
+  {
+    "source": "hybrid/feature/04_Deep_Feature_Fusion/deep_feature_fusion_fast.py",
+    "target": "feature_level/deep_feature_fusion_fast.py",
+    "sha256": "94ccd87204f036e0ba94d79aa64b4638b273112e98419195d2f8227e33cabb9b",
+    "note": "Available candidate; archive provenance evaluated separately Selected as runner default in authenticity audit; see verification."
+  },
+  {
+    "source": "hybrid/feature/04_Deep_Feature_Fusion/deep_feature_fusion_simple.py",
+    "target": "feature_level/deep_feature_fusion_simple.py",
+    "sha256": "7b036e5c96e0d6d2ab53124697775f71073e1cbd80e32df8e22ec3f026971a08",
+    "note": "Available candidate; archive provenance evaluated separately"
+  },
+  {
+    "source": "hybrid/Edge_Gradient/edge_feature_fusion_gray_final.py",
+    "target": "hybrid_fusion/edge_laplacian.py",
+    "sha256": "d17f923ec708d55e49962dff3b7e7bb93b11a0ec9ca34cf7dbfa4a8ad03b8365",
+    "note": "Original grayscale class and array helpers; omit auxiliary logging and detector Runner settings recovered from the original main() plus archived CPU mode."
+  },
+  {
+    "source": "hybrid/Segment/yolo_clade.py",
+    "target": "hybrid_fusion/segment_gff.py",
+    "sha256": "0889b51cdcaef8323cc41bf3bf73c342fc1b7edc08e90121572017f7eab9fa99",
+    "note": "Original kernels; frozen settings applied by common CLI"
+  },
+  {
+    "source": "hybrid/ATSM_GF/fusion.py",
+    "target": "hybrid_fusion/atsm_gf.py",
+    "sha256": "45790daeaeadfd9a7f6dbb40a6f846f50879b68a961f961bfa40583e24d4b9e0",
+    "note": "Byte-for-byte copy"
+  },
+  {
+    "source": "hybrid/ATSM_GF/selected_config.json",
+    "target": "configs/atsm_gf_selected.json",
+    "sha256": "10088765a435aaae38bc6be170b6e9ece292488c99004c027ff0cbe3dd9ff908",
+    "note": "Byte-for-byte copy"
+  },
+  {
+    "source": "hybrid/ATSM_GF/config.json",
+    "target": "configs/atsm_gf_development.json",
+    "sha256": "6e7beffb81dab78c03fdd8c32e71f1f75343c3fcfcc6dee15ff9c3bb807de609",
+    "note": "Byte-for-byte copy"
+  },
+  {
+    "source": "hybrid/Evaluation/evaluation.py",
+    "target": "evaluation/legacy_image_quality.py",
+    "sha256": "fd4ce276bc308721cfba83f38b96fce79c1f2a1e500267072e3282fb708d6ed2",
+    "note": "Original legacy scorer; historical batch identity unverified"
+  },
+  {
+    "source": "hybrid/feature/05_Research_Evaluation/research_fusion_evaluation.py",
+    "target": "evaluation/feature_archive_candidate.py",
+    "sha256": "c97084d366aeba4e41cfc78d8191de93ec9c9b2228d008530e6596cf020d22db",
+    "note": "Available standalone evaluation candidate; not the shared scorer"
+  },
+  {
+    "source": "hybrid/Final_Evaluation/common.py",
+    "target": "evaluation/common.py",
+    "sha256": "95af263243ef48c1d1ec9a91047e42499dc59a165c90a6f37f4dcccfc919c058",
+    "note": "Relocated configuration and outputs; readers honor the frozen manifest for all methods."
+  },
+  {
+    "source": "hybrid/Final_Evaluation/evaluate_fusion.py",
+    "target": "evaluation/evaluate_fusion.py",
+    "sha256": "8526009e4d882a191dc4686e82dd1fbaa22c9db604406f3df1c4be6aa8a0e735",
+    "note": "Relocated IO; metric functions preserved"
+  },
+  {
+    "source": "hybrid/Final_Evaluation/evaluate_detection.py",
+    "target": "evaluation/detection_metrics.py",
+    "sha256": "64e44bc061114c59048a2bd48a2f1bd4da40af4e420d3ebefe8391b267ba56e8",
+    "note": "Original class-aware matching and COCO evaluator; removed external environment path"
+  },
+  {
+    "source": "hybrid/Final_Evaluation/dataset_manifest.json",
+    "target": "datasets/manifests/benchmark.json",
+    "sha256": "9cf8141b724578c3bd69027db03d9257ac9a1d0fba204ff360bf6d6404c50c33",
+    "note": "Frozen pair IDs and original inputs; omit color paths"
+  },
+  {
+    "source": "hybrid/Final_Results/Multi_Detector_Analysis/Configurations/benchmark_inputs.json",
+    "target": "datasets/manifests/benchmark.json",
+    "sha256": "f7d284d0b4fea26032d094a5033d169d7edaa4a7a53d913026facfd9ca4d1f2b",
+    "note": "Frozen pair IDs and original inputs; omit color paths"
+  },
+  {
+    "source": "hybrid/Springer_Nature_LaTeX_Template/supplementary/shared-protocol-fusion-quality.csv",
+    "target": "results/image_fusion/shared-protocol-fusion-quality.csv",
+    "sha256": "0c8612f5e2deb5c79221fca52071def4d7a59c12306487fa10a9f8d309c33662",
+    "note": "Byte-for-byte copy"
+  },
+  {
+    "source": "hybrid/Final_Results/Fusion_Metrics/fusion_metrics_per_image.csv",
+    "target": "results/image_fusion/fusion_metrics_per_image.csv",
+    "sha256": "0068a67476b1d7a67ced0174a3bbcfc3297a3382753e948c25d6888bd818d773",
+    "note": "Byte-for-byte copy"
+  },
+  {
+    "source": "hybrid/Final_Results/Fusion_Metrics/development_selection.csv",
+    "target": "results/image_fusion/development_selection.csv",
+    "sha256": "82962bd8ee1a31686f19d0f338ed71f86df920041d0b0594383bb7294569f5f5",
+    "note": "Byte-for-byte copy"
+  },
+  {
+    "source": "hybrid/Feature_and_Pixel_level_outputs/outputs_pixel/all_datasets_all_techniques_results.csv",
+    "target": "results/image_fusion/archived_pixel.csv",
+    "sha256": "7e72f8199630cfd62242f13c0bf7c13c7ae7fe869eb8a722742df7a4c9b7816f",
+    "note": "Path and filename columns stripped; all retained values preserved"
+  },
+  {
+    "source": "hybrid/Feature_and_Pixel_level_outputs/outputs/all_datasets_all_techniques_results.csv",
+    "target": "results/image_fusion/archived_feature.csv",
+    "sha256": "f675f56713ac7ef863db67cf6d746bb27068aface303cf5d909520898e6c89d1",
+    "note": "Path and filename columns stripped; all retained values preserved"
+  },
+  {
+    "source": "hybrid/Final_Results/Multi_Detector_Analysis/Tables/LLVIP_yolo11m_original.csv",
+    "target": "results/object_detection/LLVIP_yolo11m_original.csv",
+    "sha256": "458a716e72a0a5d780e52c0dc141fc67c7c2b3244769b0df50f4dd2dfe32e5ad",
+    "note": "Projection to published metrics and detection counts; original numeric strings retained"
+  },
+  {
+    "source": "hybrid/Final_Results/Multi_Detector_Analysis/Tables/LLVIP_yolo26x_original.csv",
+    "target": "results/object_detection/LLVIP_yolo26x_original.csv",
+    "sha256": "f974c5d4a544dddea17834eff8d2e5461bbb1043a4d0699463d84f3489460270",
+    "note": "Projection to published metrics and detection counts; original numeric strings retained"
+  },
+  {
+    "source": "hybrid/Final_Results/Multi_Detector_Analysis/Tables/M3FD_yolo11m_original.csv",
+    "target": "results/object_detection/M3FD_yolo11m_original.csv",
+    "sha256": "3b7d941355c0ee92be31a34b49a38c16b97d77fa07ecde515b1ae6484decaee5",
+    "note": "Projection to published metrics and detection counts; original numeric strings retained"
+  },
+  {
+    "source": "hybrid/Final_Results/Multi_Detector_Analysis/Tables/M3FD_yolo26x_original.csv",
+    "target": "results/object_detection/M3FD_yolo26x_original.csv",
+    "sha256": "e7512273ad6f33938c2338d4344bc5b81887ff4fc0c5c837a72c7936243b084d",
+    "note": "Projection to published metrics and detection counts; original numeric strings retained"
+  },
+  {
+    "source": "hybrid/Final_Evaluation/evaluate_detection.py",
+    "target": "object_detection/predict.py",
+    "sha256": "64e44bc061114c59048a2bd48a2f1bd4da40af4e420d3ebefe8391b267ba56e8",
+    "note": "Standalone adapter retains the corresponding YOLO options, class mappings and box handling"
+  },
+  {
+    "source": "hybrid/Final_Results/Multi_Detector_Analysis/inference.py",
+    "target": "object_detection/predict.py",
+    "sha256": "401e3e1457d7d21bf453e1e18fe6dec9b83d4795c4ec70789ac9ebe8f875c9a2",
+    "note": "Standalone adapter retains the corresponding YOLO options, class mappings and box handling"
+  }
+]

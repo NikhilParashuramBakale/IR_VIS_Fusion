@@ -1,0 +1,20 @@
+{
+  "model": "yolo26x",
+  "size": 640,
+  "fp16": true,
+  "network": "fixed square letterbox",
+  "postprocessing": "end-to-end head top-300, no NMS",
+  "max_detections": 300,
+  "score_floor": 0.001,
+  "device": "cuda:0",
+  "batch": 1,
+  "weights": "weights/yolo26x.pt",
+  "weights_sha256": "9fdd44a31c504547ffb81d2c6d9e6dac3493c8eaa8b0398d3f43bae6c7003e92",
+  "cuda": "12.1",
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.5.1+cu121",
+  "torchvision": "0.20.1+cu121",
+  "ultralytics": "8.4.50",
+  "opencv": "4.13.0",
+  "source_sha256": "401e3e1457d7d21bf453e1e18fe6dec9b83d4795c4ec70789ac9ebe8f875c9a2"
+}

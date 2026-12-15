@@ -1,0 +1,10 @@
+{
+  "scales": [1.0, 3.0, 7.0],
+  "guided_radius": 8,
+  "guided_epsilon": 0.0025,
+  "variants": {
+    "balanced": {"thermal_gain": 1.0, "visible_gain": 1.0},
+    "thermal": {"thermal_gain": 1.4, "visible_gain": 1.0},
+    "visible": {"thermal_gain": 1.0, "visible_gain": 1.4}
+  }
+}

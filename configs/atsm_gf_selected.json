@@ -1,0 +1,70 @@
+{
+  "variant": "visible",
+  "parameters": {
+    "scales": [
+      1.0,
+      3.0,
+      7.0
+    ],
+    "guided_radius": 8,
+    "guided_epsilon": 0.0025,
+    "thermal_gain": 1.0,
+    "visible_gain": 1.4
+  },
+  "scores": {
+    "balanced": 0.6787703922664062,
+    "thermal": 0.6775711029589407,
+    "visible": 0.6839055416929094
+  },
+  "development_signature": "02b11ccaa1406116078631763370933a6693944c7c70a7d500ea8aef134716d2",
+  "development_pairs": [
+    {
+      "dataset": "LLVIP",
+      "image_id": "010001"
+    },
+    {
+      "dataset": "LLVIP",
+      "image_id": "010002"
+    },
+    {
+      "dataset": "LLVIP",
+      "image_id": "010003"
+    },
+    {
+      "dataset": "LLVIP",
+      "image_id": "010004"
+    },
+    {
+      "dataset": "LLVIP",
+      "image_id": "010005"
+    },
+    {
+      "dataset": "LLVIP",
+      "image_id": "010006"
+    },
+    {
+      "dataset": "M3FD",
+      "image_id": "00300"
+    },
+    {
+      "dataset": "M3FD",
+      "image_id": "00301"
+    },
+    {
+      "dataset": "M3FD",
+      "image_id": "00302"
+    },
+    {
+      "dataset": "M3FD",
+      "image_id": "00303"
+    },
+    {
+      "dataset": "M3FD",
+      "image_id": "00304"
+    },
+    {
+      "dataset": "M3FD",
+      "image_id": "00305"
+    }
+  ]
+}

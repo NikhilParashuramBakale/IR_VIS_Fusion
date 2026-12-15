@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite this repository and the associated manuscript when using these files."
+title: "Comparative Analysis of Infrared-Visible Image Fusion Techniques for Enhanced Image Interpretation and Object Detection"
+type: software
+authors:
+  - given-names: Nihal
+    family-names: Soni
+  - given-names: Nikhil Parashuram
+    family-names: Bakale
+  - given-names: Pranav P.
+    family-names: Sanjee
+  - given-names: Srividya
+    family-names: M. S.
+  - given-names: Anala
+    family-names: M. R.

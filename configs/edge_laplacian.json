@@ -1,0 +1,9 @@
+{
+  "sobel_ksize": 13,
+  "canny_low": 50,
+  "canny_high": 50,
+  "gaussian_blur": 5,
+  "contrast_enhance": false,
+  "edge_weight": 0.8,
+  "detail_gain": 0.35
+}

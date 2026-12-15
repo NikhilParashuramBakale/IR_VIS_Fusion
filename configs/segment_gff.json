@@ -1,0 +1,11 @@
+{
+  "weights": "weights/yolov8s-seg.pt",
+  "confidence": 0.15,
+  "iou": 0.45,
+  "radius": 16,
+  "eps": 0.01,
+  "alpha": 0.6,
+  "mask_combine": "union",
+  "segment_ir": true,
+  "weights_sha256": "0bac0770b55e5eb5b76a61bc535673288dcec36c2bc0cd25ee0d584c632f3413"
+}

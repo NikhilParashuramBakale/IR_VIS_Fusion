@@ -1,0 +1,1463 @@
+{
+  "fusion": [
+    {
+      "dataset": "D1",
+      "image": "030001",
+      "method": "laplacian",
+      "archive": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D1",
+      "image": "030001",
+      "method": "dwt",
+      "archive": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D1",
+      "image": "030001",
+      "method": "dtcwt",
+      "archive": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D1",
+      "image": "030001",
+      "method": "gff",
+      "archive": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 46.0,
+        "mae": 1.8863609313964844
+      },
+      "original": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D1",
+      "image": "030001",
+      "method": "edge_lap",
+      "archive": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 135.0,
+        "mae": 1.7956192016601562
+      },
+      "original": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D1",
+      "image": "030001",
+      "method": "atsm_gf",
+      "archive": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D1",
+      "image": "030001",
+      "method": "segment_gff",
+      "archive": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 34.0,
+        "mae": 0.08206558227539062
+      },
+      "original": {
+        "shape": [
+          1024,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D1",
+      "image": "030001",
+      "method": "edge",
+      "archive": {
+        "shape": [
+          1024,
+          1280,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8"
+      },
+      "original": {
+        "shape": [
+          1024,
+          1280,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280,
+          3
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D1",
+      "image": "030001",
+      "method": "sift",
+      "archive": {
+        "shape": [
+          1024,
+          1280,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280
+        ],
+        "reference_dtype": "uint8"
+      },
+      "original": {
+        "shape": [
+          1024,
+          1280,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          1024,
+          1280,
+          3
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D2",
+      "image": "000976",
+      "method": "laplacian",
+      "archive": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D2",
+      "image": "000976",
+      "method": "dwt",
+      "archive": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D2",
+      "image": "000976",
+      "method": "dtcwt",
+      "archive": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D2",
+      "image": "000976",
+      "method": "gff",
+      "archive": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 54.0,
+        "mae": 2.669476318359375
+      },
+      "original": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D2",
+      "image": "000976",
+      "method": "edge_lap",
+      "archive": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 66.0,
+        "mae": 2.9695037841796874
+      },
+      "original": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D2",
+      "image": "000976",
+      "method": "atsm_gf",
+      "archive": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          512,
+          640
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D2",
+      "image": "000976",
+      "method": "edge",
+      "archive": {
+        "shape": [
+          512,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8"
+      },
+      "original": {
+        "shape": [
+          512,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640,
+          3
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D2",
+      "image": "000976",
+      "method": "sift",
+      "archive": {
+        "shape": [
+          512,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640
+        ],
+        "reference_dtype": "uint8"
+      },
+      "original": {
+        "shape": [
+          512,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          512,
+          640,
+          3
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D3",
+      "image": "cali_l_2023_10_17_12_06_59_287",
+      "method": "laplacian",
+      "archive": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D3",
+      "image": "cali_l_2023_10_17_12_06_59_287",
+      "method": "dwt",
+      "archive": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D3",
+      "image": "cali_l_2023_10_17_12_06_59_287",
+      "method": "dtcwt",
+      "archive": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D3",
+      "image": "cali_l_2023_10_17_12_06_59_287",
+      "method": "gff",
+      "archive": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 23.0,
+        "mae": 1.1529679361979166
+      },
+      "original": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D3",
+      "image": "cali_l_2023_10_17_12_06_59_287",
+      "method": "edge_lap",
+      "archive": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 65.0,
+        "mae": 2.722140299479167
+      },
+      "original": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D3",
+      "image": "cali_l_2023_10_17_12_06_59_287",
+      "method": "atsm_gf",
+      "archive": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          960,
+          1280
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D3",
+      "image": "cali_l_2023_10_17_12_06_59_287",
+      "method": "edge",
+      "archive": {
+        "shape": [
+          960,
+          1280,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8"
+      },
+      "original": {
+        "shape": [
+          960,
+          1280,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280,
+          3
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D3",
+      "image": "cali_l_2023_10_17_12_06_59_287",
+      "method": "sift",
+      "archive": {
+        "shape": [
+          960,
+          1280,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280
+        ],
+        "reference_dtype": "uint8"
+      },
+      "original": {
+        "shape": [
+          960,
+          1280,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          960,
+          1280,
+          3
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D4",
+      "image": "00630",
+      "method": "laplacian",
+      "archive": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D4",
+      "image": "00630",
+      "method": "dwt",
+      "archive": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D4",
+      "image": "00630",
+      "method": "dtcwt",
+      "archive": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D4",
+      "image": "00630",
+      "method": "gff",
+      "archive": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 38.0,
+        "mae": 0.9614308675130209
+      },
+      "original": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "batch_candidate_vs_original": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D4",
+      "image": "00630",
+      "method": "edge_lap",
+      "archive": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 53.0,
+        "mae": 1.0329170227050781
+      },
+      "original": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D4",
+      "image": "00630",
+      "method": "atsm_gf",
+      "archive": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      },
+      "original": {
+        "shape": [
+          768,
+          1024
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D4",
+      "image": "00630",
+      "method": "edge",
+      "archive": {
+        "shape": [
+          768,
+          1024,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8"
+      },
+      "original": {
+        "shape": [
+          768,
+          1024,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024,
+          3
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    },
+    {
+      "dataset": "D4",
+      "image": "00630",
+      "method": "sift",
+      "archive": {
+        "shape": [
+          768,
+          1024,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024
+        ],
+        "reference_dtype": "uint8"
+      },
+      "original": {
+        "shape": [
+          768,
+          1024,
+          3
+        ],
+        "dtype": "uint8",
+        "reference_shape": [
+          768,
+          1024,
+          3
+        ],
+        "reference_dtype": "uint8",
+        "max_abs": 0.0,
+        "mae": 0.0
+      }
+    }
+  ],
+  "feature_gray": [
+    {
+      "dataset": "D1",
+      "id": "030001",
+      "method": "edge",
+      "shape": [
+        1024,
+        1280
+      ],
+      "dtype": "uint8",
+      "original_equal": true,
+      "archive_max": 0,
+      "archive_mae": 0.0
+    },
+    {
+      "dataset": "D1",
+      "id": "030001",
+      "method": "sift",
+      "shape": [
+        1024,
+        1280
+      ],
+      "dtype": "uint8",
+      "original_equal": true,
+      "archive_max": 243,
+      "archive_mae": 39.58482284545899
+    },
+    {
+      "dataset": "D1",
+      "id": "030001",
+      "method": "segment",
+      "shape": [
+        1024,
+        1280
+      ],
+      "dtype": "uint8",
+      "original_equal": true,
+      "archive_max": 11,
+      "archive_mae": 0.0030914306640625
+    },
+    {
+      "dataset": "D1",
+      "id": "030001",
+      "method": "deep",
+      "shape": [
+        1024,
+        1280
+      ],
+      "dtype": "uint8",
+      "original_equal": true,
+      "archive_max": 100,
+      "archive_mae": 9.182907867431641
+    },
+    {
+      "dataset": "D4",
+      "id": "00630",
+      "method": "edge",
+      "shape": [
+        768,
+        1024
+      ],
+      "dtype": "uint8",
+      "original_equal": true,
+      "archive_max": 0,
+      "archive_mae": 0.0
+    },
+    {
+      "dataset": "D4",
+      "id": "00630",
+      "method": "sift",
+      "shape": [
+        768,
+        1024
+      ],
+      "dtype": "uint8",
+      "original_equal": true,
+      "archive_max": 162,
+      "archive_mae": 23.028485616048176
+    },
+    {
+      "dataset": "D4",
+      "id": "00630",
+      "method": "segment",
+      "shape": [
+        768,
+        1024
+      ],
+      "dtype": "uint8",
+      "original_equal": true,
+      "archive_max": 4,
+      "archive_mae": 0.00038909912109375
+    },
+    {
+      "dataset": "D4",
+      "id": "00630",
+      "method": "deep",
+      "shape": [
+        768,
+        1024
+      ],
+      "dtype": "uint8",
+      "original_equal": true,
+      "archive_max": 91,
+      "archive_mae": 6.954736073811849
+    }
+  ],
+  "gff_bilateral": [
+    {
+      "dataset": "D1",
+      "id": "030001",
+      "max_abs": 0,
+      "mae": 0.0
+    },
+    {
+      "dataset": "D2",
+      "id": "000976",
+      "max_abs": 0,
+      "mae": 0.0
+    },
+    {
+      "dataset": "D3",
+      "id": "cali_l_2023_10_17_12_06_59_287",
+      "max_abs": 0,
+      "mae": 0.0
+    },
+    {
+      "dataset": "D4",
+      "id": "00630",
+      "max_abs": 0,
+      "mae": 0.0
+    }
+  ],
+  "detection_max_csv_discrepancy": 4.991948521215761e-09,
+  "detection_configurations": 52,
+  "detector_smoke_box_counts": {
+    "11": 9,
+    "26": 185
+  }
+}

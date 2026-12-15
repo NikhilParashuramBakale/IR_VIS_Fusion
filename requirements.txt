@@ -1,0 +1,13 @@
+# Install the PyTorch wheel pair first, using the CUDA or CPU index in README.md.
+torch==2.5.1
+torchvision==0.20.1
+numpy==2.4.4
+opencv-contrib-python==4.13.0.92
+scipy==1.17.1
+pandas==3.0.3
+scikit-image==0.26.0
+PyWavelets==1.8.0
+Pillow==12.2.0
+ultralytics==8.4.50
+pycocotools==2.0.11
+matplotlib==3.10.9
